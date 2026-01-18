@@ -1,0 +1,7 @@
+run simple python using poerty : poerty run python file_name(main.py)
+run fastapi code : poerty run uvicorn path(replace (/) with dot(.)) file_name(remove python extention (.py)and using : ) 
+--reload {using this if necessary }
+{
+  note:
+  uvicorn:this can be used to run the code of fastapi.
+}
